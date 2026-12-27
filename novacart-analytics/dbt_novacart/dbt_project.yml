@@ -1,0 +1,11 @@
+name: dbt_novacart
+profile: dbt_novacart
+
+models:
+  dbt_novacart:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: mart
+      +materialized: table

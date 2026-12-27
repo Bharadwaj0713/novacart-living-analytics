@@ -1,0 +1,14 @@
+
+    
+    
+    
+    create table "novacart"."staging"."city_map" ("raw_city" text,"city" text)
+  ;
+    -- dbt seed --
+    
+          insert into "novacart"."staging"."city_map" ("raw_city", "city") values
+          (%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s)
+      
+
+;
+  

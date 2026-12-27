@@ -1,0 +1,43 @@
+campaign_id,campaign_name,channel,objective,start_date,end_date,budget,spend,impressions,clicks
+C001,Meta_Prospecting_Always-On_001,Meta Ads,Prospecting,2025-04-01,2026-03-31,1006000.0,813000.0,5807142,51689
+C002,Meta_Prospecting_MonsoonRefresh_002,Meta Ads,Prospecting,2026-01-25,2026-03-01,56000.0,46300.0,330714,5326
+C003,Meta_Prospecting_EOSSJune_003,Meta Ads,Prospecting,2025-08-26,2025-09-25,49000.0,42300.0,302142,5056
+C004,Meta_Prospecting_NewYearReset_004,Meta Ads,Prospecting,2025-07-07,2025-07-29,57000.0,47800.0,341428,5829
+C005,Meta_Prospecting_IndependenceDay_005,Meta Ads,Prospecting,2026-02-17,2026-03-28,54000.0,43300.0,309285,3689
+C006,Meta_Prospecting_WinterComfort_006,Meta Ads,Prospecting,2025-04-06,2025-04-17,7000.0,6600.0,47142,799
+C007,Meta_Prospecting_ValentineGifting_007,Meta Ads,Prospecting,2025-05-22,2025-06-09,29000.0,26800.0,191428,1949
+C008,Meta_Prospecting_IndependenceDay_008,Meta Ads,Prospecting,2026-01-14,2026-02-22,76000.0,67100.0,479285,7980
+C009,Meta_Retargeting_IndependenceDay_009,Meta Ads,Retargeting,2025-10-22,2025-11-22,46000.0,45300.0,323571,4348
+C010,Meta_Retargeting_BigFestiveSale_010,Meta Ads,Retargeting,2025-09-30,2025-10-28,36000.0,30400.0,217142,3593
+C011,Meta_Retargeting_DiwaliGlow_011,Meta Ads,Retargeting,2025-12-05,2026-01-07,23000.0,20400.0,145714,1958
+C012,Meta_Retargeting_WinterComfort_012,Meta Ads,Retargeting,2025-11-26,2026-01-01,44000.0,39600.0,282857,2540
+C013,Google_Brand_Always-On_013,Google Search,Brand,2025-04-01,2026-03-31,124000.0,116400.0,132033,7613
+C014,Google_Brand_NewYearReset_014,Google Search,Brand,2025-06-28,2025-08-03,11000.0,11300.0,10897,589
+C015,Google_Non-Brand_Always-On_015,Google Search,Non-Brand,2025-04-01,2026-03-31,232000.0,195700.0,266527,15353
+C016,Google_Non-Brand_BigFestiveSale_016,Google Search,Non-Brand,2026-02-19,2026-03-06,10000.0,8900.0,29563,976
+C017,Google_Non-Brand_SpringHome_017,Google Search,Non-Brand,2026-01-30,2026-02-27,14000.0,11400.0,12332,878
+C018,Google_Shopping_Always-On_018,Google PMax,Shopping,2025-04-01,2026-03-31,442000.0,382300.0,4247777,68555
+C019,Google_Shopping_RepublicDaySale_019,Google PMax,Shopping,2025-04-05,2025-04-16,5000.0,4400.0,48888,700
+C020,Google_Shopping_BigFestiveSale_020,Google PMax,Shopping,2025-07-28,2025-08-25,11000.0,11100.0,123333,1595
+C021,Instagram_Awareness_EOSSJune_021,Instagram Influencer,Awareness,2025-08-13,2025-09-24,87000.0,86500.0,393181,4032
+C022,Instagram_Awareness_NewYearReset_022,Instagram Influencer,Awareness,2025-12-11,2026-01-21,123000.0,105900.0,481363,7685
+C023,Instagram_Awareness_NewYearReset_023,Instagram Influencer,Awareness,2025-08-09,2025-08-24,15000.0,13600.0,61818,992
+C024,Instagram_Awareness_FestivePrep_024,Instagram Influencer,Awareness,2025-09-02,2025-09-17,11000.0,9800.0,44545,724
+C025,Email_Retention_Always-On_025,Email,Retention,2025-04-01,2026-03-31,58000.0,49700.0,414166,9673
+C026,Email_Retention_EOSSJune_026,Email,Retention,2026-02-12,2026-03-03,4000.0,3400.0,28333,831
+C027,Email_Retention_SpringHome_027,Email,Retention,2025-11-12,2025-11-28,4000.0,3100.0,25833,699
+C028,Email_Retention_SpringHome_028,Email,Retention,2026-01-09,2026-02-22,5000.0,4600.0,38333,688
+C029,Email_Retention_FestivePrep_029,Email,Retention,2025-06-20,2025-07-07,2000.0,1700.0,14166,284
+C030,Email_Retention_RepublicDaySale_030,Email,Retention,2025-09-03,2025-10-13,6000.0,5100.0,42500,1456
+C031,WhatsApp_Retention_Always-On_031,WhatsApp,Retention,2025-04-01,2026-03-31,72000.0,60000.0,70588,5880
+C032,WhatsApp_Retention_NewYearReset_032,WhatsApp,Retention,2025-10-30,2025-12-09,7000.0,5700.0,6705,466
+C033,WhatsApp_Retention_DiwaliGlow_033,WhatsApp,Retention,2025-08-04,2025-08-28,3000.0,2500.0,2941,191
+C034,WhatsApp_Retention_NewYearReset_034,WhatsApp,Retention,2025-04-30,2025-06-04,2000.0,2000.0,2352,186
+C035,Affiliate_Performance_Always-On_035,Affiliate,Performance,2025-04-01,2026-03-31,202000.0,186900.0,161709,10702
+C036,Affiliate_Performance_RepublicDaySale_036,Affiliate,Performance,2025-11-28,2025-12-26,9000.0,7500.0,11201,616
+C037,Amazon_Marketplace_Always-On_037,Amazon Sponsored Ads,Marketplace,2025-04-01,2026-03-31,1103000.0,980400.0,990363,63982
+C038,Amazon_Marketplace_BigFestiveSale_038,Amazon Sponsored Ads,Marketplace,2026-02-08,2026-03-09,25000.0,23600.0,17541,1304
+C039,Amazon_Marketplace_ValentineGifting_039,Amazon Sponsored Ads,Marketplace,2025-05-05,2025-06-11,48000.0,42000.0,36257,2900
+C040,Flipkart_Marketplace_Always-On_040,Flipkart Ads,Marketplace,2025-04-01,2026-03-31,668000.0,644900.0,683198,34679
+C041,Flipkart_Marketplace_ValentineGifting_041,Flipkart Ads,Marketplace,2025-11-17,2025-12-27,30000.0,29000.0,27592,1610
+C042,Flipkart_Marketplace_EOSSJune_042,Flipkart Ads,Marketplace,2025-12-20,2026-01-16,31000.0,29400.0,22613,1752

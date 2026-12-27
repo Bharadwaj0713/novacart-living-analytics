@@ -1,0 +1,122 @@
+product_id,sku,product_name,category,sub_category,mrp,selling_price,unit_cost,launch_date,avg_rating
+P0001,NCL-KIT-0001,Vana Tri-Ply Kadai,Kitchen & Dining,Cookware,1849.0,1849,976,2024-10-24,4.0
+P0002,NCL-KIT-0002,Terra Tri-Ply Kadai,Kitchen & Dining,Cookware,599.0,509,313,2024-11-16,4.4
+P0003,NCL-KIT-0003,Zen Tri-Ply Kadai,Kitchen & Dining,Cookware,1699.0,1359,814,2024-02-10,4.2
+P0004,NCL-KIT-0004,Saanjh Non-Stick Tawa,Kitchen & Dining,Cookware,1949.0,1754,1103,2024-07-22,4.0
+P0005,NCL-KIT-0005,Indigo Non-Stick Tawa,Kitchen & Dining,Cookware,1999.0,1999,1202,2024-03-24,4.2
+P0006,NCL-KIT-0006,Terra Cast Iron Skillet,Kitchen & Dining,Cookware,999.0,899,544,2025-05-20,4.5
+P0007,NCL-KIT-0007,Zen Cast Iron Skillet,Kitchen & Dining,Cookware,599.0,509,278,2024-05-23,4.4
+P0008,NCL-KIT-0008,Lumen Saucepan Set,Kitchen & Dining,Cookware,2149.0,1719,1005,2023-10-09,4.2
+P0009,NCL-KIT-0009,Indigo Saucepan Set,Kitchen & Dining,Cookware,1799.0,1799,1092,2024-12-25,4.2
+P0010,NCL-KIT-0010,Terra Glass Jar Set,Kitchen & Dining,Storage,1299.0,1104,628,2024-12-03,4.6
+P0011,NCL-KIT-0011,Vana Glass Jar Set,Kitchen & Dining,Storage,1749.0,1487,762,2023-03-13,4.2
+P0012,NCL-KIT-0012,Sutra Steel Canister Trio,Kitchen & Dining,Storage,349.0,314,193,2023-10-01,4.0
+P0013,NCL-KIT-0013,Lumen Steel Canister Trio,Kitchen & Dining,Storage,2199.0,1979,1075,2025-02-09,4.1
+P0014,NCL-KIT-0014,Vana Steel Canister Trio,Kitchen & Dining,Storage,1749.0,1487,872,2023-09-11,4.3
+P0015,NCL-KIT-0015,Mitti Spice Box,Kitchen & Dining,Storage,349.0,349,186,2024-09-19,3.9
+P0016,NCL-KIT-0016,Kosha Spice Box,Kitchen & Dining,Storage,1399.0,1399,836,2024-02-20,4.3
+P0017,NCL-KIT-0017,Saanjh Ceramic Dinner Set,Kitchen & Dining,Serveware,1099.0,1099,579,2023-11-02,4.2
+P0018,NCL-KIT-0018,Kosha Ceramic Dinner Set,Kitchen & Dining,Serveware,1849.0,1664,1052,2025-05-15,4.0
+P0019,NCL-KIT-0019,Nova Ceramic Dinner Set,Kitchen & Dining,Serveware,1899.0,1709,977,2023-03-13,4.0
+P0020,NCL-KIT-0020,Nova Brass Serving Bowl,Kitchen & Dining,Serveware,1549.0,1549,809,2023-10-03,4.1
+P0021,NCL-KIT-0021,Terra Brass Serving Bowl,Kitchen & Dining,Serveware,1899.0,1709,993,2023-05-07,4.0
+P0022,NCL-KIT-0022,Ritu Brass Serving Bowl,Kitchen & Dining,Serveware,499.0,449,264,2024-06-09,4.6
+P0023,NCL-KIT-0023,Vana Bamboo Platter,Kitchen & Dining,Serveware,1599.0,1599,868,2025-06-09,3.6
+P0024,NCL-KIT-0024,Aura Bamboo Platter,Kitchen & Dining,Serveware,1599.0,1599,833,2024-06-06,3.7
+P0025,NCL-KIT-0025,Zen Hand Blender,Kitchen & Dining,Appliances,1399.0,1049,567,2024-05-03,4.2
+P0026,NCL-KIT-0026,Terra Hand Blender,Kitchen & Dining,Appliances,1049.0,892,496,2024-03-02,4.1
+P0027,NCL-KIT-0027,Aura Electric Kettle,Kitchen & Dining,Appliances,1499.0,1499,840,2023-04-17,4.2
+P0028,NCL-KIT-0028,Indigo Electric Kettle,Kitchen & Dining,Appliances,1899.0,1519,941,2023-09-11,3.9
+P0029,NCL-KIT-0029,Saanjh Air Fryer Mini,Kitchen & Dining,Appliances,1099.0,879,539,2025-05-16,4.4
+P0030,NCL-KIT-0030,Sutra Air Fryer Mini,Kitchen & Dining,Appliances,949.0,807,467,2023-10-13,3.9
+P0031,NCL-KIT-0031,Indigo Air Fryer Mini,Kitchen & Dining,Appliances,649.0,649,345,2025-05-22,4.2
+P0032,NCL-HOM-0032,Indigo Macrame Hanging,Home Decor,Wall Decor,1149.0,1034,547,2025-03-15,4.0
+P0033,NCL-HOM-0033,Nova Macrame Hanging,Home Decor,Wall Decor,899.0,899,523,2023-12-08,3.7
+P0034,NCL-HOM-0034,Mitti Framed Art Print,Home Decor,Wall Decor,499.0,499,289,2025-01-18,3.7
+P0035,NCL-HOM-0035,Sutra Framed Art Print,Home Decor,Wall Decor,799.0,639,322,2024-03-25,4.0
+P0036,NCL-HOM-0036,Mitti Wall Clock,Home Decor,Wall Decor,1449.0,1449,751,2023-04-29,3.8
+P0037,NCL-HOM-0037,Terra Wall Clock,Home Decor,Wall Decor,1249.0,1249,633,2023-01-23,3.6
+P0038,NCL-HOM-0038,Nova Rattan Pendant Lamp,Home Decor,Lighting,949.0,854,478,2025-04-14,4.3
+P0039,NCL-HOM-0039,Vana Rattan Pendant Lamp,Home Decor,Lighting,1899.0,1709,841,2024-03-25,4.2
+P0040,NCL-HOM-0040,Indigo Rattan Pendant Lamp,Home Decor,Lighting,1349.0,1349,706,2023-01-23,4.2
+P0041,NCL-HOM-0041,Nova Fairy Light String,Home Decor,Lighting,1649.0,1402,696,2025-02-01,4.5
+P0042,NCL-HOM-0042,Terra Fairy Light String,Home Decor,Lighting,1699.0,1359,590,2023-01-17,4.0
+P0043,NCL-HOM-0043,Mitti Fairy Light String,Home Decor,Lighting,1299.0,1039,632,2023-09-18,3.8
+P0044,NCL-HOM-0044,Kosha Table Lamp,Home Decor,Lighting,699.0,629,299,2024-02-13,4.7
+P0045,NCL-HOM-0045,Nova Table Lamp,Home Decor,Lighting,449.0,449,227,2023-11-19,4.7
+P0046,NCL-HOM-0046,Aura Block-Print Cushion Cover,Home Decor,Cushions & Throws,549.0,494,254,2025-04-08,3.6
+P0047,NCL-HOM-0047,Nova Block-Print Cushion Cover,Home Decor,Cushions & Throws,299.0,299,158,2025-01-17,4.3
+P0048,NCL-HOM-0048,Sutra Block-Print Cushion Cover,Home Decor,Cushions & Throws,1449.0,1304,696,2023-02-18,4.1
+P0049,NCL-HOM-0049,Vana Cotton Throw,Home Decor,Cushions & Throws,549.0,494,298,2024-08-01,4.2
+P0050,NCL-HOM-0050,Indigo Cotton Throw,Home Decor,Cushions & Throws,349.0,314,167,2024-05-29,3.7
+P0051,NCL-HOM-0051,Indigo Ceramic Planter,Home Decor,Planters,399.0,319,172,2023-08-04,3.9
+P0052,NCL-HOM-0052,Nova Ceramic Planter,Home Decor,Planters,1599.0,1359,691,2025-05-31,4.1
+P0053,NCL-HOM-0053,Terra Ceramic Planter,Home Decor,Planters,1199.0,1019,590,2025-01-20,4.0
+P0054,NCL-HOM-0054,Vana Hanging Planter Set,Home Decor,Planters,1099.0,989,583,2023-05-06,3.6
+P0055,NCL-HOM-0055,Sutra Hanging Planter Set,Home Decor,Planters,899.0,809,419,2023-06-14,4.0
+P0056,NCL-BED-0056,Lumen Percale Bedsheet King,Bed & Bath,Bedsheets,1099.0,934,579,2024-03-08,4.3
+P0057,NCL-BED-0057,Zen Percale Bedsheet King,Bed & Bath,Bedsheets,2099.0,1784,986,2023-03-07,4.4
+P0058,NCL-BED-0058,Sutra Percale Bedsheet King,Bed & Bath,Bedsheets,799.0,679,368,2023-09-17,4.5
+P0059,NCL-BED-0059,Lumen Cotton Bedsheet Double,Bed & Bath,Bedsheets,2349.0,2349,1182,2023-06-02,4.6
+P0060,NCL-BED-0060,Nova Cotton Bedsheet Double,Bed & Bath,Bedsheets,2049.0,1639,835,2024-12-21,4.1
+P0061,NCL-BED-0061,Terra Dohar Quilt,Bed & Bath,Bedsheets,749.0,637,366,2024-03-04,4.2
+P0062,NCL-BED-0062,Lumen Dohar Quilt,Bed & Bath,Bedsheets,1999.0,1599,983,2024-02-24,3.4
+P0063,NCL-BED-0063,Vana Dohar Quilt,Bed & Bath,Bedsheets,2349.0,2349,1143,2024-10-11,4.2
+P0064,NCL-BED-0064,Terra Bamboo Bath Towel,Bed & Bath,Towels,1099.0,879,492,2024-08-27,4.2
+P0065,NCL-BED-0065,Zen Bamboo Bath Towel,Bed & Bath,Towels,1149.0,1034,562,2025-05-15,4.4
+P0066,NCL-BED-0066,Lumen Hand Towel Set,Bed & Bath,Towels,1549.0,1162,649,2024-10-18,4.4
+P0067,NCL-BED-0067,Nova Hand Towel Set,Bed & Bath,Towels,1199.0,899,525,2025-01-31,4.3
+P0068,NCL-BED-0068,Indigo Bath Mat,Bed & Bath,Bath Accessories,1649.0,1402,777,2023-04-20,4.6
+P0069,NCL-BED-0069,Saanjh Bath Mat,Bed & Bath,Bath Accessories,2149.0,1934,940,2023-10-11,4.3
+P0070,NCL-BED-0070,Kosha Soap Dispenser Set,Bed & Bath,Bath Accessories,2499.0,1999,1062,2023-04-10,4.3
+P0071,NCL-BED-0071,Ritu Soap Dispenser Set,Bed & Bath,Bath Accessories,599.0,449,235,2023-05-03,4.4
+P0072,NCL-BED-0072,Sutra Soap Dispenser Set,Bed & Bath,Bath Accessories,2299.0,2299,1200,2024-08-08,4.0
+P0073,NCL-PER-0073,Mitti Vitamin C Serum,Personal Care,Skincare,649.0,649,244,2023-05-21,3.4
+P0074,NCL-PER-0074,Indigo Vitamin C Serum,Personal Care,Skincare,749.0,674,193,2023-02-16,3.9
+P0075,NCL-PER-0075,Zen Vitamin C Serum,Personal Care,Skincare,749.0,562,218,2025-01-31,4.6
+P0076,NCL-PER-0076,Terra Ubtan Face Wash,Personal Care,Skincare,549.0,439,168,2023-04-23,3.8
+P0077,NCL-PER-0077,Lumen Ubtan Face Wash,Personal Care,Skincare,249.0,199,69,2023-01-15,4.4
+P0078,NCL-PER-0078,Saanjh Sunscreen SPF50,Personal Care,Skincare,599.0,599,224,2023-02-19,3.5
+P0079,NCL-PER-0079,Ritu Sunscreen SPF50,Personal Care,Skincare,299.0,299,107,2023-12-05,3.9
+P0080,NCL-PER-0080,Sutra Sunscreen SPF50,Personal Care,Skincare,749.0,637,250,2025-06-01,4.2
+P0081,NCL-PER-0081,Mitti Night Cream,Personal Care,Skincare,649.0,552,234,2023-05-23,4.1
+P0082,NCL-PER-0082,Lumen Night Cream,Personal Care,Skincare,449.0,382,177,2023-05-14,4.1
+P0083,NCL-PER-0083,Saanjh Night Cream,Personal Care,Skincare,349.0,314,109,2024-12-08,4.1
+P0084,NCL-PER-0084,Mitti Onion Hair Oil,Personal Care,Haircare,599.0,539,195,2023-07-15,4.0
+P0085,NCL-PER-0085,Kosha Onion Hair Oil,Personal Care,Haircare,499.0,449,153,2023-11-12,4.0
+P0086,NCL-PER-0086,Lumen Onion Hair Oil,Personal Care,Haircare,649.0,552,223,2024-05-24,4.0
+P0087,NCL-PER-0087,Aura Bhringraj Shampoo,Personal Care,Haircare,399.0,339,148,2024-05-17,4.3
+P0088,NCL-PER-0088,Saanjh Bhringraj Shampoo,Personal Care,Haircare,549.0,467,163,2025-03-08,4.3
+P0089,NCL-PER-0089,Lumen Bhringraj Shampoo,Personal Care,Haircare,799.0,679,275,2023-02-20,4.5
+P0090,NCL-PER-0090,Indigo Hair Mask,Personal Care,Haircare,299.0,269,83,2023-10-28,4.0
+P0091,NCL-PER-0091,Sutra Hair Mask,Personal Care,Haircare,749.0,599,260,2024-09-30,3.8
+P0092,NCL-PER-0092,Terra Hair Mask,Personal Care,Haircare,249.0,224,80,2023-05-19,4.9
+P0093,NCL-PER-0093,Ritu Body Lotion,Personal Care,Bath & Body,699.0,629,242,2023-10-28,4.4
+P0094,NCL-PER-0094,Zen Body Lotion,Personal Care,Bath & Body,549.0,549,194,2023-01-10,4.4
+P0095,NCL-PER-0095,Kosha Body Lotion,Personal Care,Bath & Body,899.0,764,263,2024-12-22,4.0
+P0096,NCL-PER-0096,Ritu Sandal Body Wash,Personal Care,Bath & Body,699.0,629,278,2023-03-14,4.0
+P0097,NCL-PER-0097,Indigo Sandal Body Wash,Personal Care,Bath & Body,299.0,224,89,2024-07-22,4.3
+P0098,NCL-PER-0098,Saanjh Lip Balm Duo,Personal Care,Bath & Body,199.0,179,62,2024-03-19,4.2
+P0099,NCL-PER-0099,Mitti Lip Balm Duo,Personal Care,Bath & Body,649.0,552,206,2024-07-06,3.7
+P0100,NCL-PER-0100,Ritu Lip Balm Duo,Personal Care,Bath & Body,549.0,494,195,2023-02-22,4.3
+P0101,NCL-WEL-0101,Zen Yoga Mat 6mm,Wellness,Yoga & Fitness,1649.0,1402,573,2023-12-12,3.8
+P0102,NCL-WEL-0102,Ritu Yoga Mat 6mm,Wellness,Yoga & Fitness,849.0,637,288,2023-11-03,3.8
+P0103,NCL-WEL-0103,Sutra Yoga Mat 6mm,Wellness,Yoga & Fitness,749.0,749,332,2024-07-01,4.3
+P0104,NCL-WEL-0104,Aura Resistance Band Set,Wellness,Yoga & Fitness,699.0,559,256,2023-01-07,3.6
+P0105,NCL-WEL-0105,Kosha Resistance Band Set,Wellness,Yoga & Fitness,1199.0,1019,448,2024-08-08,3.3
+P0106,NCL-WEL-0106,Indigo Resistance Band Set,Wellness,Yoga & Fitness,1749.0,1399,570,2025-03-23,4.4
+P0107,NCL-WEL-0107,Ritu Foam Roller,Wellness,Yoga & Fitness,1249.0,937,376,2023-05-19,4.7
+P0108,NCL-WEL-0108,Indigo Foam Roller,Wellness,Yoga & Fitness,1399.0,1259,483,2023-09-17,3.7
+P0109,NCL-WEL-0109,Zen Foam Roller,Wellness,Yoga & Fitness,1449.0,1232,594,2025-02-12,3.5
+P0110,NCL-WEL-0110,Sutra Memory Foam Pillow,Wellness,Sleep Aids,1099.0,879,415,2023-03-18,4.4
+P0111,NCL-WEL-0111,Saanjh Memory Foam Pillow,Wellness,Sleep Aids,299.0,269,127,2023-11-29,4.2
+P0112,NCL-WEL-0112,Kosha Memory Foam Pillow,Wellness,Sleep Aids,1349.0,1079,451,2023-04-09,3.7
+P0113,NCL-WEL-0113,Kosha Silk Eye Mask,Wellness,Sleep Aids,1199.0,959,433,2025-05-06,3.9
+P0114,NCL-WEL-0114,Zen Silk Eye Mask,Wellness,Sleep Aids,299.0,269,117,2024-04-08,4.6
+P0115,NCL-WEL-0115,Saanjh Essential Oil Diffuser,Wellness,Aromatherapy,1549.0,1394,519,2024-02-09,4.0
+P0116,NCL-WEL-0116,Mitti Essential Oil Diffuser,Wellness,Aromatherapy,1599.0,1599,757,2023-12-24,4.3
+P0117,NCL-WEL-0117,Kosha Lavender Oil,Wellness,Aromatherapy,699.0,629,279,2023-04-18,3.5
+P0118,NCL-WEL-0118,Vana Lavender Oil,Wellness,Aromatherapy,849.0,637,334,2024-06-01,4.0
+P0119,NCL-WEL-0119,Ritu Lavender Oil,Wellness,Aromatherapy,799.0,799,378,2024-05-14,3.8
+P0120,NCL-WEL-0120,Mitti Scented Candle,Wellness,Aromatherapy,1749.0,1399,579,2024-01-14,4.0
+P0121,NCL-WEL-0121,Terra Scented Candle,Wellness,Aromatherapy,1649.0,1484,572,2025-03-12,3.9
